@@ -1,0 +1,7 @@
+{
+    "id": 1,
+    "complaint": "The motor is overheating and producing a burning smell.",
+    "category": "Electrical",
+    "priority": "High",
+    "created_at": "2026-12-24 12:30:00"
+}
