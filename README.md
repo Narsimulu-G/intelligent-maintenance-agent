@@ -1,204 +1,61 @@
-
 # OpsFlo AI Developer Intern Assignment
 
-This repository contains the two selected assignment tasks, one from each required group.
+This repository contains the two selected tasks required by the assessment: Task 1 from Group 1 and Task 4 from Group 2. Each task has its own folder, README, requirements, and entry points.
 
-| Assignment task | Implementation | Entry point |
-|---|---|---|
-| Task 1 — Intelligent Maintenance Agent | Root directory: complaint classification, priority assignment, and SQLite storage | `python main.py` or `streamlit run app.py` |
-| Task 4 — Retrieval-Based AI Assistant (RAG Basics) | [`task4_rag_assistant/`](task4_rag_assistant/README.md): maintenance document retrieval and grounded answers | `python -m task4_rag_assistant.main` |
+## Tasks
 
-See the Task 4 README for its setup, ingestion, usage, architecture, and examples. The Task 1 documentation follows below.
+- [Task 1 — Intelligent Maintenance Agent](<task-1-maintenance-agent/README.md>) classifies complaints, assigns priority, validates the result, and stores it in SQLite. It includes a CLI and Streamlit interface.
+- [Task 4 — Retrieval-Based AI Assistant](<task-4-rag-assistant/README.md>) loads maintenance documents, chunks and embeds them, retrieves relevant content from ChromaDB, and generates a grounded answer. It includes a CLI and Streamlit interface.
 
----
+## Setup
 
-# Task 1 — Intelligent Maintenance Agent
+Use Python 3.10 or newer. From the repository root in the VS Code terminal:
 
-## 1. Project Overview
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
 
-The Intelligent Maintenance Agent is an AI-powered application
-that processes industrial equipment maintenance complaints.
+Create `.env` in the repository root with:
 
-Employees can submit maintenance complaints in natural language.
-The application uses Google Gemini to classify complaints,
-assign maintenance priorities, validate the results, and store
-them in an SQLite database.
+```text
+GEMINI_API_KEY=your_gemini_api_key
+```
 
-## 2. Problem Statement
+## Run the applications
 
-Industrial maintenance teams receive complaints in natural
-language. Manually analyzing and prioritizing these complaints
-can take time and lead to inconsistent decisions.
+Task 1 Streamlit interface:
 
-This project automates the initial complaint classification
-and priority assignment process.
+```powershell
+python -m streamlit run "task-1-maintenance-agent/app.py" --server.port 8501
+```
 
-## 3. Project Objectives
+Task 4 Streamlit interface:
 
-- Accept natural-language maintenance complaints.
-- Classify complaints into predefined categories.
-- Assign maintenance priority.
-- Generate structured JSON output.
-- Validate AI-generated results.
-- Store complaints in an SQLite database.
-- Retrieve and display saved complaint records.
+```powershell
+python -m streamlit run "task-4-rag-assistant/streamlit_app.py" --server.port 8502
+```
 
-## 4. Technologies Used
+Both interfaces can run at the same time in separate terminals. Task 1 CLI:
 
-- Python
-- Google Gemini API
-- Google GenAI Python SDK
-- SQLite
-- JSON
-- python-dotenv
+```powershell
+python "task-1-maintenance-agent/main.py"
+```
 
-## 5. Complaint Categories
+Task 4 CLI:
 
-The application supports four categories:
+```powershell
+python "task-4-rag-assistant/main.py"
+```
 
-| Category | Description |
-|---|---|
-| Electrical | Electrical wiring, power, and electrical faults |
-| Mechanical | Motors, belts, bearings, and mechanical faults |
-| Sensor | Sensors and measurement-related faults |
-| Unknown | Complaints whose category cannot be determined |
+## Samples and documentation
 
-## 6. Priority Levels
+- [Task 1 sample output](<task-1-maintenance-agent/outputs/sample_output.json>)
+- [Task 4 sample output](<task-4-rag-assistant/sample_output.json>)
+- [Assumptions](documentation/assumptions.md)
+- [Trade-offs](documentation/tradeoffs.md)
+- [Production improvements](documentation/production_improvements.md)
+- [Architecture](documentation/architecture.md)
 
-| Priority | Description |
-|---|---|
-| High | Equipment stopped, serious overheating, or electrical hazards |
-| Medium | Significant faults affecting equipment operation |
-| Low | Minor issues that do not seriously affect operation |
-
-## 7. Project Structure
-
-intelligent-maintenance-agent/
-- main.py
-- classifier.py
-- database.py
-- prompt.py
-- models.py
-- requirements.txt
-- .env
-- .gitignore
-- database/
-  - maintenance.db
-- outputs/
-  - sample_output.json
-- README.md
-
-## 8. Installation and Setup
-
-### Step 1: Clone or download the project
-
-Open the project folder in VS Code.
-
-### Step 2: Create a virtual environment
-
-    python -m venv venv
-
-### Step 3: Activate the environment
-
-Windows PowerShell:
-
-    .\venv\Scripts\Activate.ps1
-
-### Step 4: Install dependencies
-
-    pip install -r requirements.txt
-
-### Step 5: Configure Gemini API key
-
-Create a `.env` file in the project root:
-
-    GEMINI_API_KEY=your_gemini_api_key
-
-Never share or commit your API key.
-
-## 9. Running the Application
-
-Execute:
-
-    python main.py
-
-Enter a maintenance complaint when prompted.
-
-The application classifies the complaint, validates the
-classification, stores the result in SQLite, and displays
-the saved record.
-
-## 10. Sample Output
-
-    {
-        "id": 1,
-        "complaint": "The motor is overheating and producing a burning smell.",
-        "category": "Electrical",
-        "priority": "High",
-        "created_at": "2026-12-24 12:30:00"
-    }
-
-## 11. Database Design
-
-Database: maintenance.db
-
-Table: maintenance_complaints
-
-| Column | Data type |
-|---|---|
-| id | INTEGER PRIMARY KEY AUTOINCREMENT |
-| complaint | TEXT |
-| category | TEXT |
-| priority | TEXT |
-| created_at | DATETIME |
-
-The application uses SQLite to store and retrieve maintenance
-complaints.
-
-## 12. Validation
-
-The application validates:
-
-- Required JSON fields.
-- Allowed complaint categories.
-- Allowed priority levels.
-- Correct data types.
-- Non-empty complaint text.
-- Preservation of the original complaint.
-
-Invalid AI responses are rejected.
-
-## 13. AI-Based Classification vs Rule-Based Classification
-
-This project uses Google Gemini for complaint classification
-and priority assignment.
-
-Unlike a simple keyword-based rule system, the AI model can
-interpret natural-language complaints and understand context.
-
-However, AI predictions may occasionally be incorrect.
-The application validates the returned structure and allowed
-values, but this does not guarantee that the classification
-itself is factually correct.
-
-## 14. Limitations
-
-- Classification depends on Gemini API availability.
-- Internet connectivity is required for AI classification.
-- AI predictions may occasionally be inaccurate.
-- The current application runs through a terminal.
-- Human review is recommended for safety-critical complaints.
-
-## 15. Future Improvements
-
-- Add human approval for high-priority complaints.
-- Add maintenance history and reporting.
-- Improve classification accuracy through evaluation.
-- Add authentication and role-based access.
-- Introduce monitoring and production error handling.
-
-## 16. Conclusion
-
-The Intelligent Maintenance Agent demonstrates how
-generative AI and SQL databases can be combined to automate
-industrial maintenance complaint processing.
+The root `requirements.txt` installs both tasks' dependencies. Each task also has a separate requirements file.

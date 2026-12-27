@@ -1,0 +1,5 @@
+Machine Safety and Isolation
+
+Stop equipment before performing repairs, clearing jams, or conducting hands-on inspection. Isolate and lock out the relevant energy sources according to the site lockout procedure, and verify that hazardous motion has stopped before work begins. Only trained and authorized personnel may perform maintenance.
+
+Wear the protective equipment required for the task and follow the equipment-specific operating procedure. Never bypass a guard or safety interlock. If the correct isolation point or safe procedure is unclear, do not proceed; contact the site supervisor or qualified maintenance staff.

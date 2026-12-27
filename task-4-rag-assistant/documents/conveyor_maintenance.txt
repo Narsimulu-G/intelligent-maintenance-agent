@@ -1,0 +1,5 @@
+Conveyor Belt Inspection and Maintenance
+
+Inspect conveyor belt tension regularly. A belt that is too loose can slip; a belt that is too tight can place excess load on bearings. Check for unusual vibration, fraying, cracks, and material buildup. Inspect roller and pulley alignment when vibration or belt tracking problems are observed. Remove accumulated debris before returning equipment to service.
+
+If unusual vibration is present, stop the conveyor before hands-on inspection. Check belt tension and inspect roller alignment. Examine bearings for visible damage or abnormal movement. Do not reach into or work near moving conveyor parts.

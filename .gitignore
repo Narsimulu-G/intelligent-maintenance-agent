@@ -1,11 +1,11 @@
-# Python virtual environment
+# Python virtual environments
 venv/
 .venv/
 
-# Environment variables and API keys
+# API keys
 .env
 
-# Python cache files
+# Python generated files
 __pycache__/
 *.py[cod]
 
@@ -16,6 +16,7 @@ __pycache__/
 *.db-journal
 *.sqlite-journal
 
-# Task 4 local vector index and generated interaction log
-task4_rag_assistant/vector_db/
-task4_rag_assistant/logs/*.jsonl
+# Generated Task 4 data
+task-4-rag-assistant/vector_db/
+task-4-rag-assistant/logs/retrieval_logs.json
+task-4-rag-assistant/Retrieval-Based Maintenance Assistant/

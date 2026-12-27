@@ -1,0 +1,5 @@
+Electric Motor and Pump Checks
+
+During a routine inspection, check the motor casing for abnormal heat, listen for unusual noise, and inspect the mounting and visible wiring for damage. Check that cooling openings are not blocked. A burning smell, smoke, exposed conductor, or rapidly increasing temperature requires stopping the equipment and notifying qualified maintenance personnel.
+
+For pumps, inspect for leakage, unusual vibration, and loose mounting fasteners. Record the observed condition and equipment identifier. Do not open electrical enclosures or dismantle a pump unless trained, authorized, and following the site isolation procedure.

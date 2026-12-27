@@ -1,0 +1,19 @@
+{
+  "note": "Illustrative example. Similarity distances and retrieved chunks can vary by embedding model and corpus indexing.",
+  "user_query": "What should I inspect if a conveyor belt vibrates?",
+  "retrieved_chunks": [
+    {
+      "source": "conveyor_maintenance.txt",
+      "chunk_index": 0,
+      "distance": 0.18,
+      "text": "Conveyor Belt Inspection and Maintenance\n\nInspect conveyor belt tension regularly. A belt that is too loose can slip; a belt that is too tight can place excess load on bearings. Check for unusual vibration, fraying, cracks, and material buildup. Inspect roller and pulley alignment when vibration or belt tracking problems are observed. Remove accumulated debris before returning equipment to service.\n\nIf unusual vibration is present, stop the conveyor before hands-on inspection."
+    },
+    {
+      "source": "conveyor_maintenance.txt",
+      "chunk_index": 1,
+      "distance": 0.24,
+      "text": "stop the conveyor before hands-on inspection. Check belt tension and inspect roller alignment. Examine bearings for visible damage or abnormal movement. Do not reach into or work near moving conveyor parts."
+    }
+  ],
+  "generated_response": "Stop the conveyor before hands-on inspection. Check belt tension and roller alignment, and examine the bearings for visible damage or abnormal movement. Do not reach into or work near moving parts. (Source: conveyor_maintenance.txt)"
+}

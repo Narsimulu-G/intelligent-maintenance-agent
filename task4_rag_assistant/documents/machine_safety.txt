@@ -1,5 +1,0 @@
-Maintenance Safety Procedure
-
-Before inspection, adjustment, cleaning, or repair, stop the equipment and isolate all energy sources using the site's lockout and tagout procedure. Verify that the machine cannot restart before work begins. Wear the personal protective equipment required for the task and the site. Keep guards in place during normal operation. Never reach into moving equipment. If an unsafe condition cannot be controlled, stop work and notify the supervisor. Only trained and authorized personnel may perform electrical work.
-
-Follow the facility's approved procedure for the particular machine and task. Do not remove a guard while equipment is operating. Keep the work area clear and make sure the people involved understand that maintenance is underway. If a machine starts unexpectedly, a guard is damaged, or an energy source cannot be isolated, stop the task and contact the responsible supervisor. This sample document does not replace site training, risk assessment, or the machine manufacturer's safety instructions. It does not define electrical isolation points or a complete lockout sequence; use the approved site procedure for those details.

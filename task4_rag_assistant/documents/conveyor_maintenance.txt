@@ -1,5 +1,0 @@
-Conveyor Belt Inspection and Maintenance
-
-Inspect belt tension regularly and check for unusual vibration, fraying, or surface damage. Check that rollers are aligned and rotate freely. Remove accumulated debris from the belt and rollers. Lubricate moving components according to the equipment manufacturer's schedule. Record inspection findings and report recurring vibration to the maintenance supervisor. Stop the conveyor and isolate its energy before performing repairs or reaching into moving parts.
-
-During a routine visual inspection, look along the belt for uneven tracking and note whether material is collecting near the rollers. Compare observations with the previous inspection record so a recurring condition can be reported. The sample guidance does not provide numeric belt tension settings, alignment tolerances, or lubrication intervals. Use the equipment manufacturer's instructions for those values. Do not attempt an adjustment while the conveyor is moving. After a permitted maintenance activity, make sure tools and loose materials are clear before the equipment is returned to service under the site's procedure.

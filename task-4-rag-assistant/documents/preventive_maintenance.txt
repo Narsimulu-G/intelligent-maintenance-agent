@@ -1,0 +1,5 @@
+Preventive Maintenance Schedule
+
+At the beginning of each shift, operators should visually check for leaks, unusual noise, abnormal vibration, damaged guards, and warning indicators. Record issues in the maintenance log and report any safety concern promptly.
+
+Once each month, qualified maintenance personnel should inspect belt tension and alignment, check accessible fasteners, and review lubrication points against the equipment manufacturer's instructions. The manufacturer's schedule takes precedence when it specifies a different interval. Keep a dated record of inspections, findings, and corrective work.
