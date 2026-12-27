@@ -1,5 +1,18 @@
 
-# Intelligent Maintenance Agent
+# OpsFlo AI Developer Intern Assignment
+
+This repository contains the two selected assignment tasks, one from each required group.
+
+| Assignment task | Implementation | Entry point |
+|---|---|---|
+| Task 1 — Intelligent Maintenance Agent | Root directory: complaint classification, priority assignment, and SQLite storage | `python main.py` or `streamlit run app.py` |
+| Task 4 — Retrieval-Based AI Assistant (RAG Basics) | [`task4_rag_assistant/`](task4_rag_assistant/README.md): maintenance document retrieval and grounded answers | `python -m task4_rag_assistant.main` |
+
+See the Task 4 README for its setup, ingestion, usage, architecture, and examples. The Task 1 documentation follows below.
+
+---
+
+# Task 1 — Intelligent Maintenance Agent
 
 ## 1. Project Overview
 

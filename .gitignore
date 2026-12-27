@@ -15,3 +15,7 @@ __pycache__/
 # Temporary SQLite files
 *.db-journal
 *.sqlite-journal
+
+# Task 4 local vector index and generated interaction log
+task4_rag_assistant/vector_db/
+task4_rag_assistant/logs/*.jsonl
