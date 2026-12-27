@@ -7,6 +7,33 @@ This repository contains the two selected tasks required by the assessment: Task
 - [Task 1 — Intelligent Maintenance Agent](<task-1-maintenance-agent/README.md>) classifies complaints, assigns priority, validates the result, and stores it in SQLite. It includes a CLI and Streamlit interface.
 - [Task 4 — Retrieval-Based AI Assistant](<task-4-rag-assistant/README.md>) loads maintenance documents, chunks and embeds them, retrieves relevant content from ChromaDB, and generates a grounded answer. It includes a CLI and Streamlit interface.
 
+## Task workflows
+
+### Task 1 — Complaint classification
+
+```mermaid
+flowchart LR
+    A[Employee complaint] --> B[Gemini classifies issue and priority]
+    B --> C[Validate category and priority]
+    C --> D[(SQLite complaint database)]
+    D --> E[Show saved complaint]
+```
+
+### Task 4 — Retrieval-based answers
+
+```mermaid
+flowchart LR
+    A[Maintenance documents] --> B[Load and split into chunks]
+    B --> C[Create Gemini embeddings]
+    C --> D[(Chroma vector database)]
+    E[User question] --> F[Create query embedding]
+    F --> G[Find the most similar chunks]
+    D --> G
+    G --> H[Gemini answers from retrieved text]
+    G --> I[Display and log retrieved chunks]
+    H --> I
+```
+
 ## Setup
 
 Use Python 3.10 or newer. From the repository root in the VS Code terminal:

@@ -72,6 +72,16 @@ task-1-maintenance-agent/
 - outputs/sample_output.json
 - README.md
 
+## Workflow
+
+```mermaid
+flowchart LR
+    A[Employee complaint] --> B[Gemini classification and priority]
+    B --> C[Validate the result]
+    C --> D[(SQLite database)]
+    D --> E[Display saved complaint]
+```
+
 ## 8. Installation and Setup
 
 ### Step 1: Clone or download the project

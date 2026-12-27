@@ -23,7 +23,7 @@ python -m streamlit run "task-4-rag-assistant/streamlit_app.py" --server.port 85
 
 The first run embeds and stores the document chunks. Later runs reuse unchanged chunk IDs in `vector_db/`. Type `exit` to quit. `GEMINI_MODEL` and `GEMINI_EMBEDDING_MODEL` can override the defaults `gemini-3.5-flash-lite` and `gemini-embedding-001`.
 
-## Architecture
+## Workflow
 
 ```mermaid
 flowchart LR
